@@ -22,7 +22,7 @@ A comprehensive backend service providing cryptocurrency token insights and Hype
 ### 1. Clone and Install
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/RiteshDhapate/Full-Stack-Engineer-new--Backend-Assignment.git
 cd token-analytics-api
 npm install
 ```
